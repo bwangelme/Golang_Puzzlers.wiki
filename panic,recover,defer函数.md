@@ -12,3 +12,4 @@
 
 + defer 函数的执行顺序和它的定义顺序是完全相反的
 + defer 语句每次执行的时候，Go 会把它携带的 defer 函数及其参数值存储到另一个栈中，这个栈是遵循 FILO(First Input Last Output)原则的。
++ defer 函数中也可以引发`panic`，这样可以把`recover`捕获的`panic`包装一下再抛出去。
