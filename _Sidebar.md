@@ -11,3 +11,4 @@
 8. [Goroutine](/bwangelme/Golang_Puzzlers/wiki/Goroutine)
 9. [if,for,switch语句](/bwangelme/Golang_Puzzlers/wiki/if,for,switch语句)
 10. [错误处理](/bwangelme/Golang_Puzzlers/wiki/错误处理)
+11. [panic,recover,defer函数](/bwnagelme/Golang_Puzzlers/wiki/panic,recover,defer函数)
